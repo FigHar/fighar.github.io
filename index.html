@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Double Exposure Generator</title>
+    <link rel="stylesheet" href="figfinal.css"> 
+
+</head>
+<body>
+    <header class="headline">
+        <h1>Figgy's Double Exposure Generator</h1>
+    </header>
+
+    <hr>
+
+    <div class="controls">
+        <button id="btn-layer1">Subject</button>
+        <button id="btn-layer2">Contrast</button>
+    </div>
+
+    <div class="exposure-container">
+        <img id="layer1" alt="Base Layer Image">
+        <img id="layer2" alt="Overlay Layer Image">
+    </div>
+
+    <button id="btn-save-photo" type="button">I Like This One!</button>
+
+    <section class="saved-photos" aria-labelledby="saved-photos-heading">
+        <h2 id="saved-photos-heading">Keepers</h2>
+        <div id="saved-photos-list" class="saved-photos-list">
+            <p id="saved-photos-empty">Nothin' Cool Yet?!</p>
+        </div>
+        <button id="btn-clear-photos" type="button">Clear Saved Photos</button>
+        <p id="saved-photos-status" class="visually-hidden" role="status" aria-live="polite"></p>
+    </section>
+
+    <script src="figfinal.js"></script>
+</body>
+</html>
+
+<!-- This was so fun, and so hard. Thank you for a great class! I hope I use these lessons for personal use in the future. I'd love to make an art website someday! -->
